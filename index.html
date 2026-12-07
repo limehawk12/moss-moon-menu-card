@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Mock site and design sample for Moss &amp; Moon Bakery, a small home bakery. Not the official website.">
+  <title>Moss and Moon Bakery</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Great+Vibes&amp;family=Playfair+Display:ital,wght@0,500;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="page">
+    <article class="card" id="card">
+      <!-- GAD drop-in: gothic arch card border. Expected under assets/opt2/border/ when delivered. CSS double rule + arched top is the fallback. -->
+      <div class="card-border" aria-hidden="true"></div>
+
+      <header class="card-head">
+        <h1 class="sr-only">Moss and Moon Bakery</h1>
+        <img
+          class="logo"
+          src="assets/v2/cutouts/logo-cream.webp"
+          alt="Moss and Moon Bakery"
+          width="1082"
+          height="368">
+        <p class="site-name">Moss and Moon Bakery</p>
+      </header>
+
+      <div class="tabbar" role="tablist" aria-label="Sections">
+        <button type="button" class="tab" role="tab" id="tab-menu" aria-controls="panel-menu" aria-selected="true" tabindex="0">
+          <span class="tab-icon" aria-hidden="true"></span>
+          <span class="tab-label">Menu</span>
+        </button>
+        <button type="button" class="tab" role="tab" id="tab-about" aria-controls="panel-about" aria-selected="false" tabindex="-1">
+          <span class="tab-icon" aria-hidden="true"></span>
+          <span class="tab-label">About</span>
+        </button>
+        <button type="button" class="tab" role="tab" id="tab-photos" aria-controls="panel-photos" aria-selected="false" tabindex="-1">
+          <span class="tab-icon" aria-hidden="true"></span>
+          <span class="tab-label">Photos</span>
+        </button>
+        <button type="button" class="tab" role="tab" id="tab-contact" aria-controls="panel-contact" aria-selected="false" tabindex="-1">
+          <span class="tab-icon" aria-hidden="true"></span>
+          <span class="tab-label">Contact</span>
+        </button>
+      </div>
+
+      <main id="main" class="card-body">
+        <section id="panel-menu" class="panel" role="tabpanel" aria-labelledby="tab-menu" tabindex="0">
+          <div class="menu-card">
+            <img class="vine vine-tl" src="assets/v2/icons/corner-vine-cream.webp" alt="" width="294" height="378" loading="lazy" aria-hidden="true">
+            <img class="vine vine-tr berry" src="assets/v2/cutouts/corner-berry-tr-cream.webp" alt="" width="324" height="325" loading="lazy" aria-hidden="true">
+            <img class="vine vine-bl berry" src="assets/v2/cutouts/corner-berry-bl-cream.webp" alt="" width="285" height="319" loading="lazy" aria-hidden="true">
+            <img class="vine vine-br" src="assets/v2/icons/corner-vine-cream.webp" alt="" width="294" height="378" loading="lazy" aria-hidden="true">
+
+            <div class="menu-inner">
+              <p class="ornament">
+                <img class="moon-stars" src="assets/v2/cutouts/moon-stars-cream.webp" alt="" width="233" height="125" loading="lazy">
+              </p>
+              <h2 id="menu-title" class="script-title">December Menu</h2>
+
+              <h3 class="menu-head"><img class="menu-icon" src="assets/v2/icons/icon-cookie-cream.webp" alt="" width="374" height="278" loading="lazy" aria-hidden="true"> Cookies (4 oz) <img class="menu-icon" src="assets/v2/icons/icon-cookie-cream.webp" alt="" width="374" height="278" loading="lazy" aria-hidden="true"></h3>
+              <ul class="menu-list">
+                <li class="menu-row"><span class="item-name">Christmas Tree Cake</span><span class="leader" aria-hidden="true"></span><span class="price"></span></li>
+                <li class="menu-row"><span class="item-name">Christmas Sugar</span><span class="leader" aria-hidden="true"></span><span class="price"></span></li>
+                <li class="menu-row"><span class="item-name">Double Chocolate Peppermint</span><span class="leader" aria-hidden="true"></span><span class="price"></span></li>
+                <li class="menu-row"><span class="item-name">Banana Honeybun</span><span class="leader" aria-hidden="true"></span><span class="price"></span></li>
+                <li class="menu-row"><span class="item-name">Brown Sugar Maple Bacon</span><span class="leader" aria-hidden="true"></span><span class="price"></span></li>
+                <li class="menu-row"><span class="item-name">Eggnog</span><span class="leader" aria-hidden="true"></span><span class="price"></span></li>
+              </ul>
+
+              <h3 class="menu-head"><img class="menu-icon" src="assets/v2/icons/icon-truffle-cream.webp" alt="" width="305" height="291" loading="lazy" aria-hidden="true"> Truffles <img class="menu-icon" src="assets/v2/icons/icon-truffle-cream.webp" alt="" width="305" height="291" loading="lazy" aria-hidden="true"></h3>
+              <p class="box-note">Box of 5</p>
+              <ul class="menu-list">
+                <li class="menu-row"><span class="item-name">Peppermint Oreo</span><span class="leader" aria-hidden="true"></span><span class="price"></span></li>
+                <li class="menu-row"><span class="item-name">Gingerbread</span><span class="leader" aria-hidden="true"></span><span class="price"></span></li>
+                <li class="menu-row"><span class="item-name">Red Velvet Cake</span><span class="leader" aria-hidden="true"></span><span class="price"></span></li>
+              </ul>
+
+              <h3 class="menu-head"><img class="menu-icon" src="assets/v2/icons/icon-bark-brittle-cream.webp" alt="" width="404" height="312" loading="lazy" aria-hidden="true"> Bark &amp; Brittle <img class="menu-icon" src="assets/v2/icons/icon-bark-brittle-cream.webp" alt="" width="404" height="312" loading="lazy" aria-hidden="true"></h3>
+              <ul class="menu-list">
+                <li class="menu-row"><span class="item-name">Peppermint Bark</span><span class="leader" aria-hidden="true"></span><span class="price"></span></li>
+                <li class="menu-row"><span class="item-name">Biscoff Cookie Butter Brittle</span><span class="leader" aria-hidden="true"></span><span class="price"></span></li>
+              </ul>
+
+              <h3 class="menu-head"><img class="menu-icon" src="assets/v2/icons/icon-cookie-dough-cream.webp" alt="" width="397" height="403" loading="lazy" aria-hidden="true"> Edible Cookie Dough <img class="menu-icon" src="assets/v2/icons/icon-cookie-dough-cream.webp" alt="" width="397" height="403" loading="lazy" aria-hidden="true"></h3>
+              <div class="menu-row flavor-line"><span class="item-name">Hot Cocoa <span class="bar">|</span> Peppermint Bark <span class="bar">|</span> Sugar Cookie</span><span class="leader" aria-hidden="true"></span><span class="price"></span></div>
+              <p class="size-line">Small (4 oz) <span class="dotsep">•</span> Large (9 oz)</p>
+
+              <h3 class="menu-head"><img class="menu-icon" src="assets/v2/icons/icon-muddy-buddies-cream.webp" alt="" width="277" height="404" loading="lazy" aria-hidden="true"> Muddy Buddies <img class="menu-icon" src="assets/v2/icons/icon-muddy-buddies-cream.webp" alt="" width="277" height="404" loading="lazy" aria-hidden="true"></h3>
+              <ul class="menu-list">
+                <li class="menu-row"><span class="item-name">Grinch Muddy Buddies</span><span class="leader" aria-hidden="true"></span><span class="price"></span></li>
+                <li class="menu-row"><span class="item-name">Holiday Cookie Muddy Buddies</span><span class="leader" aria-hidden="true"></span><span class="price"></span></li>
+              </ul>
+
+              <div class="special">
+                <p class="special-marks">
+                  <img class="icon-cranberries" src="assets/v2/icons/icon-cranberries-cream.webp" alt="" width="404" height="332" loading="lazy">
+                  <img class="badge-moon" src="assets/v2/icons/badge-moon-cream.webp" alt="" width="372" height="259" loading="lazy">
+                </p>
+                <h3 class="menu-head special-head">Monthly Special</h3>
+                <h4 class="script-item">Candied Cranberries</h4>
+                <p class="desc">Cranberries soaked in lemon-lime soda, coated in powdered sugar, and baked until sweet and crunchy.</p>
+              </div>
+
+              <h3 class="menu-head"><img class="menu-icon" src="assets/v2/icons/icon-loaf-cream.webp" alt="" width="378" height="280" loading="lazy" aria-hidden="true"> Banana Bread <img class="menu-icon" src="assets/v2/icons/icon-loaf-cream.webp" alt="" width="378" height="280" loading="lazy" aria-hidden="true"></h3>
+              <div class="menu-row flavor-line"><span class="item-name">Classic Banana <span class="bar">|</span> Oreo Cookie <span class="bar">|</span> Sugar Cookie</span><span class="leader" aria-hidden="true"></span><span class="price"></span></div>
+              <div class="special flight">
+                <h4 class="script-item">Banana Bread Flight</h4>
+                <p class="flight-note">A mini loaf trio of all three flavors</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="panel-about" class="panel welcome" role="tabpanel" aria-labelledby="tab-about" tabindex="0" hidden>
+          <h2 id="about-title">Welcome to Moss &amp; Moon Bakery</h2>
+          <p>I’m so excited to introduce Moss &amp; Moon, a small bakery inspired by the beauty of nature, the magic of the changing seasons, and a touch of gothic charm.</p>
+          <p>Moss &amp; Moon specializes in homemade cakes, muffins, cookies, sweet breads, and other baked goods, with a focus on comforting flavors, beautiful presentation, and treats made with care.</p>
+          <h3 class="expect-title">What you can expect from Moss &amp; Moon:</h3>
+          <ul class="expect">
+            <li>Cakes &amp; cupcakes for celebrations</li>
+            <li>Homemade muffins</li>
+            <li>Freshly baked cookies</li>
+            <li>Seasonal breads &amp; sweet loaves</li>
+            <li>Autumn-inspired treats</li>
+            <li>Limited-edition and seasonal flavors</li>
+            <li>Custom and specialty baked goods</li>
+          </ul>
+          <p>As I build the business, I’ll be sharing upcoming menus, seasonal flavors, behind-the-scenes baking, ordering information, and plenty of sweet treats along the way.</p>
+          <p>Thank you for being here and supporting this little dream.</p>
+          <p>Welcome to Moss &amp; Moon — where homemade treats meet a little bit of woodland magic.</p>
+          <p>More coming soon.</p>
+        </section>
+
+        <section id="panel-photos" class="panel photos" role="tabpanel" aria-labelledby="tab-photos" tabindex="0" hidden>
+          <div class="carousel">
+            <button type="button" class="car-btn car-prev" aria-label="Previous photo">‹</button>
+            <ul class="slides" tabindex="0">
+            <li class="slide" id="photo-01">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-01-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-01-thumb.webp 450w, assets/v2/gallery/gallery-01.webp 900w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="Frosted mini loaves in purple tins, indoors"
+                  width="450"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-02">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-02-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-02-thumb.webp 449w, assets/v2/gallery/gallery-02.webp 899w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="A hand holding a mini loaf outdoors"
+                  width="449"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-03">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-03-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-03-thumb.webp 450w, assets/v2/gallery/gallery-03.webp 900w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="A tray of chocolate cookies or truffles"
+                  width="450"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-04">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-04-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-04-thumb.webp 450w, assets/v2/gallery/gallery-04.webp 900w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="Stacked citrus-topped loaves in containers"
+                  width="450"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-05">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-05-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-05-thumb.webp 450w, assets/v2/gallery/gallery-05.webp 900w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="A market table of packaged treats"
+                  width="450"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-06">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-06-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-06-thumb.webp 450w, assets/v2/gallery/gallery-06.webp 900w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="A hand holding a packaged crumb-top pastry"
+                  width="450"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-07">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-07-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-07-thumb.webp 450w, assets/v2/gallery/gallery-07.webp 900w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="A packaged cookie held over a market table"
+                  width="450"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-08">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-08-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-08-thumb.webp 450w, assets/v2/gallery/gallery-08.webp 900w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="A market table with citrus loaves and packaged treats"
+                  width="450"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-09">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-09-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-09-thumb.webp 450w, assets/v2/gallery/gallery-09.webp 900w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="A hand holding a packaged Biscoff cookie"
+                  width="450"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-10">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-10-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-10-thumb.webp 457w, assets/v2/gallery/gallery-10.webp 913w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="A tray of mint cookies with chocolate and cookie tops"
+                  width="457"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-11">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-11-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-11-thumb.webp 450w, assets/v2/gallery/gallery-11.webp 900w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="A packaged Halloween cookie box with a small ghost pick"
+                  width="450"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-12">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-12-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-12-thumb.webp 449w, assets/v2/gallery/gallery-12.webp 898w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="A red pastry in a box on moss"
+                  width="449"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-13">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-13-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-13-thumb.webp 450w, assets/v2/gallery/gallery-13.webp 900w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="A hand holding a loaf with berry topping"
+                  width="450"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-14">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-14-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-14-thumb.webp 450w, assets/v2/gallery/gallery-14.webp 899w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="A large cookie on parchment with candy corn"
+                  width="450"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-15">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-15-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-15-thumb.webp 449w, assets/v2/gallery/gallery-15.webp 898w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="Four kraft-wrapped banana bread loaves, from above"
+                  width="449"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-16">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-16-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-16-thumb.webp 449w, assets/v2/gallery/gallery-16.webp 899w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="A hand holding a cream-topped pastry"
+                  width="449"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            <li class="slide" id="photo-17">
+              <figure class="photo-frame">
+                <img
+                  src="assets/v2/gallery/gallery-17-thumb.webp"
+                  srcset="assets/v2/gallery/gallery-17-thumb.webp 449w, assets/v2/gallery/gallery-17.webp 898w"
+                  sizes="(min-width: 900px) 28rem, 86vw"
+                  alt="A hand holding a cookie with a frosting dollop"
+                  width="449"
+                  height="600"
+                  loading="lazy">
+              </figure>
+            </li>
+            </ul>
+            <button type="button" class="car-btn car-next" aria-label="Next photo">›</button>
+          </div>
+          <div class="dots" role="group" aria-label="Photo pages">
+          <button type="button" class="dot" data-index="0" aria-label="Photo 1 of 17"></button>
+          <button type="button" class="dot" data-index="1" aria-label="Photo 2 of 17"></button>
+          <button type="button" class="dot" data-index="2" aria-label="Photo 3 of 17"></button>
+          <button type="button" class="dot" data-index="3" aria-label="Photo 4 of 17"></button>
+          <button type="button" class="dot" data-index="4" aria-label="Photo 5 of 17"></button>
+          <button type="button" class="dot" data-index="5" aria-label="Photo 6 of 17"></button>
+          <button type="button" class="dot" data-index="6" aria-label="Photo 7 of 17"></button>
+          <button type="button" class="dot" data-index="7" aria-label="Photo 8 of 17"></button>
+          <button type="button" class="dot" data-index="8" aria-label="Photo 9 of 17"></button>
+          <button type="button" class="dot" data-index="9" aria-label="Photo 10 of 17"></button>
+          <button type="button" class="dot" data-index="10" aria-label="Photo 11 of 17"></button>
+          <button type="button" class="dot" data-index="11" aria-label="Photo 12 of 17"></button>
+          <button type="button" class="dot" data-index="12" aria-label="Photo 13 of 17"></button>
+          <button type="button" class="dot" data-index="13" aria-label="Photo 14 of 17"></button>
+          <button type="button" class="dot" data-index="14" aria-label="Photo 15 of 17"></button>
+          <button type="button" class="dot" data-index="15" aria-label="Photo 16 of 17"></button>
+          <button type="button" class="dot" data-index="16" aria-label="Photo 17 of 17"></button>
+          </div>
+        </section>
+
+        <section id="panel-contact" class="panel section-contact" role="tabpanel" aria-labelledby="tab-contact" tabindex="0" hidden>
+          <h2 id="contact-title">Contact</h2>
+          <p class="lede">Call, email, or find Moss &amp; Moon Bakery on Facebook.</p>
+          <div class="btn-row">
+            <a class="btn btn-solid" href="tel:+12695461102">Call (269) 546-1102</a>
+            <a class="btn btn-outline" href="mailto:naragontara1@gmail.com">Email</a>
+            <a class="btn btn-outline" href="https://www.facebook.com/people/Moss-Moon-Bakery/61594734870783/" target="_blank" rel="noopener">Facebook</a>
+          </div>
+          <p class="contact-details">
+            <a href="tel:+12695461102">(269) 546-1102</a><br>
+            <a href="mailto:naragontara1@gmail.com">naragontara1@gmail.com</a>
+          </p>
+
+          <div class="rule" aria-hidden="true"></div>
+
+          <h2 id="popups-title">Pop-ups</h2>
+          <ul class="popups">
+            <li>
+              <h3>Baroda</h3>
+              <p>2160 W Shawnee Rd</p>
+            </li>
+            <li>
+              <h3>Equilibrium Fitness Studio</h3>
+              <p>Three Oaks</p>
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Mock site / design sample. Not the official Moss &amp; Moon Bakery website.</p>
+      </footer>
+    </article>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
