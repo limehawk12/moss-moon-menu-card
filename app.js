@@ -84,24 +84,48 @@
   var next = document.querySelector(".car-next");
   var dots = Array.prototype.slice.call(document.querySelectorAll(".dot"));
 
-  function slideWidth() {
-    if (!slides) return 0;
-    var first = slides.querySelector(".slide");
-    return first ? first.getBoundingClientRect().width : slides.clientWidth;
+  function slideNodes() {
+    return slides ? Array.prototype.slice.call(slides.querySelectorAll(".slide")) : [];
+  }
+
+  /* Scroll position that lines this slide up in the track.
+     Uses offsetLeft so the 0.7rem gap between slides is included. */
+  function slideScrollLeft(slide) {
+    var pad = 0;
+    var cs = getComputedStyle(slides);
+    var raw = cs.scrollPaddingLeft;
+    if (raw && raw !== "auto") pad = parseFloat(raw) || 0;
+    var left = slide.offsetLeft - slides.offsetLeft - pad;
+    /* If snap is centered and the slide is narrower than the track, shift to center. */
+    if (cs.scrollSnapType && slide.offsetWidth < slides.clientWidth - 1) {
+      left -= (slides.clientWidth - slide.offsetWidth) / 2;
+    }
+    return left;
   }
 
   function currentIndex() {
-    var w = slideWidth();
-    if (!w) return 0;
-    return Math.round(slides.scrollLeft / w);
+    var nodes = slideNodes();
+    if (!nodes.length) return 0;
+    var x = slides.scrollLeft;
+    var best = 0;
+    var bestDist = Infinity;
+    for (var i = 0; i < nodes.length; i++) {
+      var dist = Math.abs(slideScrollLeft(nodes[i]) - x);
+      if (dist < bestDist) {
+        bestDist = dist;
+        best = i;
+      }
+    }
+    return best;
   }
 
   function goTo(i) {
-    var count = dots.length || 17;
+    var nodes = slideNodes();
+    var count = nodes.length || dots.length || 17;
     if (i < 0) i = 0;
     if (i > count - 1) i = count - 1;
-    var w = slideWidth();
-    slides.scrollTo({ left: i * w, behavior: "smooth" });
+    if (!nodes[i]) return;
+    slides.scrollTo({ left: slideScrollLeft(nodes[i]), behavior: "smooth" });
     syncDots(i);
   }
 
@@ -121,14 +145,18 @@
       });
     });
     var ticking = false;
+    function syncFromScroll() {
+      syncDots(currentIndex());
+    }
     slides.addEventListener("scroll", function () {
       if (ticking) return;
       ticking = true;
       requestAnimationFrame(function () {
-        syncDots(currentIndex());
+        syncFromScroll();
         ticking = false;
       });
-    });
+    }, { passive: true });
+    slides.addEventListener("scrollend", syncFromScroll);
     syncDots(0);
   }
 })();
