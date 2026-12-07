@@ -621,6 +621,18 @@ button:focus-visible {
   color: var(--cream-soft);
 }
 
+/* Phone Contact is just taller than the screen above the fixed tab bar.
+   Tighten only that tab so the mock footer clears the tabs without a scroll. */
+@media (max-width: 759px) {
+  .card:has(#panel-contact:not([hidden])) .card-head { padding-top: 0.15rem; }
+  .card:has(#panel-contact:not([hidden])) .site-name { margin-top: 0.35rem; }
+  #panel-contact .lede { margin-bottom: 0.75rem; }
+  #panel-contact .rule { margin: 0.9rem auto 0.7rem; }
+  #panel-contact .popups { gap: 0.55rem; }
+  #panel-contact .popups li { padding: 0.55rem 0.5rem; }
+  .card:has(#panel-contact:not([hidden])) .site-footer { margin-top: 0.7rem; padding-top: 0.55rem; }
+}
+
 @media (min-width: 760px) {
   .page {
     padding: 1.6rem 1.2rem 2rem;
