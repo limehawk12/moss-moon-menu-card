@@ -238,7 +238,7 @@ button:focus-visible {
  .card-body {
   position: relative;
   z-index: 1;
-  padding: 0.4rem 11.5% 0.2rem;
+  padding: 0.4rem 10% 0.2rem;
 }
 
 .panel[hidden] { display: none; }
@@ -334,7 +334,8 @@ button:focus-visible {
 }
 
 .item-name {
-  flex: 0 0 auto;
+  flex: 0 1 auto;
+  min-width: 0;
 }
 
 .leader {
@@ -346,8 +347,8 @@ button:focus-visible {
 }
 
 .price {
-  flex: 0 0 1.4rem;
-  width: 1.4rem;
+  flex: 0 0 0.55rem;
+  width: 0.55rem;
 }
 
 .box-note {
