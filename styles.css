@@ -92,30 +92,70 @@ button:focus-visible {
   width: min(42rem, 100%);
   background: var(--card);
   color: var(--cream);
-  border: 1px solid var(--line);
-  border-radius: 3.2rem 3.2rem 1.1rem 1.1rem;
-  box-shadow:
-    inset 0 0 0 6px var(--card),
-    inset 0 0 0 7px var(--line-soft);
-  padding: 1.7rem 0.85rem 1.1rem;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 17cqw 0 9cqw;
   overflow: visible;
+  container-type: inline-size;
 }
 
-/* Empty slot for a future GAD arch border image. */
+/* GAD gothic arch frame, built from pieces so the gable is not stretched. */
 .card-border {
   pointer-events: none;
   position: absolute;
   inset: 0;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 100% 100%;
+  z-index: 2;
+
+}
+
+.frame-arch {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+}
+
+.frame-side {
+  position: absolute;
+  top: 44.1667cqw;
+  bottom: 30cqw;
+  width: 3.1667cqw;
+  background-image: url("assets/opt2/border/edge-side.png");
+  background-repeat: repeat-y;
+  background-position: center top;
+  background-size: 100% auto;
+}
+
+.frame-side-l { left: 9.333cqw; }
+.frame-side-r { left: 87.333cqw; }
+
+.frame-bl,
+.frame-br {
+  position: absolute;
+  bottom: 0;
+  width: 28.333cqw;
+  height: auto;
+}
+
+.frame-bl { left: 6.667cqw; }
+.frame-br { right: 6.667cqw; }
+
+.frame-bottom {
+  position: absolute;
+  left: 35%;
+  width: 30%;
+  bottom: 1.333cqw;
+  height: 3cqw;
+  background: url("assets/opt2/border/edge-bottom.png") no-repeat center / 100% 100%;
 }
 
 .card-head {
   position: relative;
   z-index: 1;
   text-align: center;
-  padding: 0.4rem 0.6rem 0.2rem;
+  padding: 0.4rem 0.85rem 0.2rem;
 }
 
 .logo {
@@ -170,12 +210,10 @@ button:focus-visible {
 }
 
 .tab-icon {
-  display: none; /* GAD moon-phase icons drop in here */
-  width: 1.35rem;
-  height: 1.35rem;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
+  display: block;
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
 }
 
 .tab[aria-selected="true"] {
@@ -197,10 +235,10 @@ button:focus-visible {
   color: var(--cream-soft);
 }
 
-.card-body {
+ .card-body {
   position: relative;
   z-index: 1;
-  padding: 0.4rem 0.35rem 0.2rem;
+  padding: 0.4rem 11.5% 0.2rem;
 }
 
 .panel[hidden] { display: none; }
@@ -296,13 +334,12 @@ button:focus-visible {
 }
 
 .item-name {
-  flex: 0 1 auto;
-  min-width: 0;
+  flex: 0 0 auto;
 }
 
 .leader {
-  flex: 1 1 2.4rem;
-  min-width: 1.8rem;
+  flex: 1 1 1.2rem;
+  min-width: 0.7rem;
   height: 0;
   margin: 0 0 0.38em;
   border-bottom: 2px dotted var(--leader);
@@ -449,23 +486,38 @@ button:focus-visible {
 }
 
 .photo-frame {
+  position: relative;
   margin: 0;
-  width: min(100%, 24rem);
-  padding: 0.45rem;
-  border: 1px solid var(--line);
-  border-radius: 42% 42% 0.7rem 0.7rem / 2.2rem 2.2rem 0.7rem 0.7rem;
-  box-shadow:
-    inset 0 0 0 5px var(--card),
-    inset 0 0 0 6px var(--line-soft);
-  background: var(--card);
+  width: min(100%, 20rem);
+  aspect-ratio: 673 / 1118;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
 }
 
-.photo-frame img {
+.photo-frame > img:not(.photo-arch) {
   width: 100%;
-  height: auto;
-  aspect-ratio: 3 / 4;
+  height: 100%;
   object-fit: cover;
-  border-radius: 38% 38% 0.4rem 0.4rem / 1.8rem 1.8rem 0.4rem 0.4rem;
+  border-radius: 0;
+  -webkit-mask-image: url("assets/opt2/photo-frame/photo-frame-arch-mask.png");
+  mask-image: url("assets/opt2/photo-frame/photo-frame-arch-mask.png");
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+.photo-arch {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
 }
 
 .car-btn {
@@ -572,15 +624,21 @@ button:focus-visible {
 .contact-details a:hover { text-decoration: underline; text-underline-offset: 0.18em; }
 
 .rule {
-  width: min(16rem, 70%);
-  height: 0;
-  margin: 1.5rem auto 1.1rem;
+  width: min(22rem, 86%);
+  margin: 1.1rem auto 0.8rem;
   border: 0;
-  border-top: 1px solid var(--line-soft);
-  /* GAD scrollwork divider drops in as a background image on this element */
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
+}
+
+.rule img,
+.footer-divider {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.footer-divider {
+  width: min(20rem, 78%);
+  margin: 0 auto 0.55rem;
 }
 
 .popups {
@@ -609,10 +667,10 @@ button:focus-visible {
 .site-footer {
   position: relative;
   z-index: 1;
-  margin-top: 1.1rem;
-  padding-top: 0.8rem;
+  margin-top: 0.8rem;
+  padding: 0.2rem 16% 0;
   text-align: center;
-  border-top: 1px solid var(--line-soft);
+  border-top: 0;
 }
 
 .site-footer p {
@@ -641,8 +699,8 @@ button:focus-visible {
 
   .card {
     width: min(44rem, 100%);
-    padding: 2.8rem 1.6rem 1.4rem;
-    border-radius: 3.6rem 3.6rem 1.2rem 1.2rem;
+    padding: 16cqw 0 8cqw;
+    border-radius: 0;
   }
 
   .logo { width: min(18.5rem, 62%); }
@@ -654,7 +712,7 @@ button:focus-visible {
     background: transparent;
     border-top: 0;
     border-bottom: 1px solid var(--line-soft);
-    margin: 1rem 0.4rem 0.4rem;
+    margin: 1rem 13% 0.4rem;
     padding: 0 0 0.15rem;
   }
 
